@@ -65,11 +65,8 @@
 
     private static string ReverseString(string st)
     {
-        string reversest = "";
-        for (int i = st.Length - 1; i >= 0; i--)
-        {
-            reversest += st[i];
-        }
-        return reversest;
+        char[] chars = st.ToCharArray();
+        Array.Reverse(chars);
+        return new string(chars);
     }
 }
